@@ -264,6 +264,9 @@ img.im{width:100%;aspect-ratio:2/1;object-fit:cover;display:block;background:#17
 
 
 .ch,.ch:active{transform:none!important;transition:none}.ch:active{opacity:.85}.ch{-webkit-tap-highlight-color:transparent}
+/* Prevent double-tap zoom on rapid button taps (mobile) */
+button{touch-action:manipulation}
+.pm,.dpm{touch-action:manipulation;user-select:none;-webkit-user-select:none}
 /* ===== Clean pass (keep black + lime + skew) ===== */
 /* 1 toast at top, never over buttons */
 .toast{top:calc(env(safe-area-inset-top,0px) + 64px);bottom:auto;transform:translateY(-10px);z-index:80}
