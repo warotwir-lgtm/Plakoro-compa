@@ -397,6 +397,10 @@ h1{font-size:24px;margin:6px 0 2px}
   .play .num{font-size:56px}.play .gauge span{height:12px}
   .play .face{padding:5px 6px 6px;gap:3px}
 }
+:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+.ph{box-sizing:border-box;padding:var(--sat) var(--sar) var(--sab) var(--sal)}
+.toast{top:calc(var(--sat) + 64px)}
+.sheet{padding-bottom:calc(20px + var(--sab))}
 .mvlist{display:flex;flex-direction:column;gap:10px}
 @media(min-width:760px){.mvlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}}
 .rvseg{margin:0 0 6px}.rvone{display:inline-block;margin:0 0 6px;padding:4px 10px;border:1.5px solid var(--lime);color:var(--lime);font-weight:700;font-size:13px}
